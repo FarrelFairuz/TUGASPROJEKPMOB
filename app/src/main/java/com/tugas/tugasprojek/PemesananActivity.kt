@@ -145,7 +145,6 @@ class PemesananActivity : AppCompatActivity() {
         }
     }
 
-    // ================= FIRESTORE =================
 
     private fun prosesPesanan(userId: String) {
         val docRef = db.collection("barang").document(barangId)

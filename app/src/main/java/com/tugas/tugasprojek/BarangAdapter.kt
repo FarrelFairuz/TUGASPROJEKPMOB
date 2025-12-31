@@ -70,17 +70,14 @@ class BarangAdapter(
         holder.btnPesan.isEnabled = barang.stok > 0
         holder.btnPesan.alpha = if (barang.stok > 0) 1f else 0.5f
 
-        // klik item
         holder.cardView.setOnClickListener {
             onItemClick(barang)
         }
 
-        // klik favorite
         holder.favoriteIcon.setOnClickListener {
             onFavoriteClick(barang)
         }
 
-        // 🔥 klik pesan → kurangi stok Firebase
         holder.btnPesan.setOnClickListener {
             onPesanClick(barang)
         }
